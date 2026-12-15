@@ -2,9 +2,9 @@
 ; Email: yameenimaad@gmail.com
 ; This code is not for sale.
 ; Inno Setup script (https://jrsoftware.org/isinfo.php): turns dist\AtlasA0 into Output\AtlasA0-Setup-<version>.exe
-; Build:  iscc /DMyAppVersion=1.1.0 installer\atlasa0.iss      (installer\build_windows.bat does this for you)
+; Build:  iscc /DMyAppVersion=1.1.1 installer\atlasa0.iss      (installer\build_windows.bat does this for you)
 #ifndef MyAppVersion
-  #define MyAppVersion "1.1.0"
+  #define MyAppVersion "1.1.1"
 #endif
 
 [Setup]

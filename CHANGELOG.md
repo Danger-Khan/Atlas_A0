@@ -11,6 +11,8 @@ Progress on each feature, including what still needs a real run, is tracked in [
 
 ## [Unreleased]
 
+## [1.1.1] - 2026-12-15
+
 ### Fixed
 
 - GeoTIFF export with `rasterio` installed: the `.tfw` world file was deleted when the georeference was embedded, and a failed embed left a blank TIFF. The embed now goes through a temporary file, and the `.tfw` / `.prj` are written afterwards.
@@ -25,7 +27,7 @@ Progress on each feature, including what still needs a real run, is tracked in [
 
 - `LICENSE.md`, an exact copy of `LICENSE`.
 
-## [1.1.0] - 2026-11-06
+## [1.1.0] - 2026-11-09
 
 ### Added
 
@@ -47,9 +49,9 @@ Progress on each feature, including what still needs a real run, is tracked in [
 - Pillow's image-size limit is restored after the GeoTIFF write.
 - A failed georeference embed is logged.
 
-## [1.0] - November 2026
+## [1.0.0] - 2026-11-06
 
-The first versioned release, built up over milestones M1 - M17 in [`milestone.md`](milestone.md).
+The first tagged snapshot, built up over milestones M1 - M17 in [`milestone.md`](milestone.md). (The `v1.0.1` tag points at the same code as 1.1.0.)
 
 ### Added
 
@@ -68,5 +70,7 @@ The first versioned release, built up over milestones M1 - M17 in [`milestone.md
 
 - Province and country maps full of overlapping names: administrative areas are now filtered to one level, labels avoid each other, and the sheet orientation follows the area's shape (see the README's Troubleshooting section).
 
-[Unreleased]: https://github.com/Danger-Khan/Atlas_A0/compare/v1.1.0...HEAD
+[Unreleased]: https://github.com/Danger-Khan/Atlas_A0/compare/v1.1.1...HEAD
+[1.1.1]: https://github.com/Danger-Khan/Atlas_A0/compare/v1.1.0...v1.1.1
 [1.1.0]: https://github.com/Danger-Khan/Atlas_A0/releases/tag/v1.1.0
+[1.0.0]: https://github.com/Danger-Khan/Atlas_A0/releases/tag/v1.0.0

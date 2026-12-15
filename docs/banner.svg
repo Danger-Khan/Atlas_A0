@@ -98,6 +98,6 @@
 <text x="334" y="283" font-size="14.5" fill="#FFFFFF" text-anchor="middle">Georeferenced TIFF</text>
 <rect x="430" y="262" width="242" height="32" rx="16" fill="#FFFFFF" fill-opacity="0.1" stroke="#FFFFFF" stroke-opacity="0.4"/>
 <text x="551" y="283" font-size="14.5" fill="#FFFFFF" text-anchor="middle">Receptors to CSV and Excel</text>
-<text x="82" y="336" font-size="14" fill="#8FBFCA">v1.1.0 · command line, Python API and desktop app · Windows, macOS, Linux</text>
+<text x="82" y="336" font-size="14" fill="#8FBFCA">v1.1.1 · command line, Python API and desktop app · Windows, macOS, Linux</text>
 </g>
 </svg>

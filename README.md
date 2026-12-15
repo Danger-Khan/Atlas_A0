@@ -9,7 +9,7 @@ This code is not for sale.
 
 <p align="center">
   <a href="https://github.com/Danger-Khan/Atlas_A0/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/Danger-Khan/Atlas_A0/actions/workflows/ci.yml/badge.svg"></a>
-  <img alt="Version 1.1.0" src="https://img.shields.io/badge/version-1.1.0-1F7A8C">
+  <img alt="Version 1.1.1" src="https://img.shields.io/badge/version-1.1.1-1F7A8C">
   <img alt="Python 3.10 to 3.12" src="https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12-3776ab?logo=python&logoColor=white">
   <img alt="Platforms" src="https://img.shields.io/badge/platforms-Windows%20%7C%20macOS%20%7C%20Linux-555555">
   <img alt="Licence: PolyForm Noncommercial 1.0.0" src="https://img.shields.io/badge/licence-PolyForm%20Noncommercial%201.0.0-orange">

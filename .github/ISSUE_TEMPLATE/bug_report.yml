@@ -48,7 +48,7 @@ body:
     attributes:
       label: AtlasA0 version
       description: "`python -m atlasa0 --about` shows it."
-      placeholder: "1.1.0"
+      placeholder: "1.1.1"
     validations:
       required: true
   - type: input
