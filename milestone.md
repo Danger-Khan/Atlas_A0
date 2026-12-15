@@ -133,6 +133,7 @@ Last updated: 2026-11-05. No dates are committed yet - set them once M5 is compl
 - Done: TERMS, PRIVACY, NOTICE, REVIEW, CONTRIBUTING, CODE_OF_CONDUCT, pyproject.toml, GitHub CI (3 systems), issue/PR templates, Dependabot, CODEOWNERS, `launch.sh` / `launch.bat`, author line on every file (tested in `test_project_files.py`).
 - Security fixes: file-name template allows plain `{field}` only; Pillow image-size limit restored after the GeoTIFF write; georeference-embed failure is logged.
 - Open: compare LICENSE with the official PolyForm text; lawyer review of TERMS/PRIVACY; confirm governing law; file a patent only if an attorney says the idea qualifies; pin dependencies with hashes; sign the installer; real-PC runs.
+- ✅ v1.1.1 (Dec 2026): `.github/` (CI, templates, Dependabot, CODEOWNERS), `.gitignore` and the `launch.sh` executable bit restored after a browser upload dropped them; GeoTIFF `.tfw` no longer lost when rasterio is installed (embed via a temporary file, sidecars written after); tests run on Python 3.10 (tomli). Checked offline with stand-ins and with the real GIS packages (Python 3.10 and 3.13); a real map with rasterio is still to be opened in ArcMap/QGIS.
 
 ## M20 - Windows installer (v1.1.0)
 - ✅ `installer/`: app_main (writable default folders), PyInstaller spec, Inno Setup script with licence page, build script, README; static tests

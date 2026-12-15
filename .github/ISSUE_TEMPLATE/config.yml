@@ -1,0 +1,8 @@
+# Author: Imaad Ullah Khan Yameen
+# Email: yameenimaad@gmail.com
+# This code is not for sale.
+blank_issues_enabled: false
+contact_links:
+  - name: Security problem
+    url: https://github.com/Danger-Khan/Atlas_A0/blob/main/SECURITY.md
+    about: Do not open a public issue. Report it privately by email as SECURITY.md explains.

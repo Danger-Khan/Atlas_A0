@@ -1,0 +1,17 @@
+# Author: Imaad Ullah Khan Yameen
+# Email: yameenimaad@gmail.com
+# This code is not for sale.
+# Weekly update pull requests for Python packages and GitHub Actions. Review each one: run the tests and a
+# small real map before merging, because osmnx, geopandas and rasterio change behaviour between versions.
+version: 2
+updates:
+  - package-ecosystem: pip
+    directory: "/"
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 5
+
+  - package-ecosystem: github-actions
+    directory: "/"
+    schedule:
+      interval: weekly

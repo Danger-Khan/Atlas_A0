@@ -7,7 +7,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "atlasa0"
-version = "1.1.0"
+version = "1.1.1"
 description = "A0 print-ready and georeferenced maps of Pakistan from OpenStreetMap (noncommercial)."
 readme = "README.md"
 requires-python = ">=3.10"
@@ -29,7 +29,7 @@ satellite = ["contextily"]
 raster = ["rasterio"]
 excel = ["openpyxl"]
 all = ["contextily", "rasterio", "openpyxl"]
-dev = ["pytest", "openpyxl"]
+dev = ["pytest", "openpyxl", "tomli; python_version < '3.11'"]
 
 [project.scripts]
 atlasa0 = "atlasa0.cli:main"
