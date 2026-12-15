@@ -45,6 +45,29 @@ def _save_geotiff_inner(fig, ax, path, dpi, utm, ext, facecolor, meta_dpi=None):
     del rgb
     px, py =(ext[1] - ext[0]) / w, (ext[3] - ext[2]) / h
     base = os.path.splitext(path)[0]
+
+    # Optional: embed georeferencing inside the TIFF itself. It is written to a temporary file and moved over the
+    # TIFF only when it succeeds: rasterio creates the output before it checks the CRS, so writing straight to
+    # `path` left a blank TIFF after a failure. The sidecars are written afterwards because GDAL deletes an
+    # existing .tfw when it writes a TIFF of the same name.
+    tmp = base + ".embed.tif"
+    try:
+        import numpy as np
+        import rasterio
+        from rasterio.transform import from_origin
+        with Image.open(path) as im:
+            arr = np.array(im.convert("RGB"))
+        with rasterio.open(tmp, "w", driver="GTiff", height=h, width=w, count=3, dtype="uint8",
+                           crs=utm.to_wkt(), transform=from_origin(ext[0], ext[3], px, py),
+                           compress="lzw", photometric="RGB", BIGTIFF="IF_SAFER") as dst:
+            dst.write(arr.transpose(2, 0, 1))
+        os.replace(tmp, path)
+    except Exception as e:
+        log(f"TIFF georeference embed skipped ({type(e).__name__}); the .tfw/.prj sidecar files still georeference it.")
+    finally:
+        if os.path.exists(tmp):
+            os.remove(tmp)
+
     with open(base + ".tfw", "w") as f:  # world file: pixel size, rotation, upper-left pixel centre
         f.write(f"{px}\n0\n0\n{-py}\n{ext[0] + px / 2}\n{ext[3] - py / 2}\n")
     try:
@@ -53,19 +76,6 @@ def _save_geotiff_inner(fig, ax, path, dpi, utm, ext, facecolor, meta_dpi=None):
         wkt = utm.to_wkt()
     with open(base + ".prj", "w") as f:
         f.write(wkt)
-
-    try:  # optional: embed georeferencing inside the TIFF itself
-        import numpy as np
-        import rasterio
-        from rasterio.transform import from_origin
-        with Image.open(path) as im:
-            arr = np.array(im.convert("RGB"))
-        with rasterio.open(path, "w", driver="GTiff", height=h, width=w, count=3, dtype="uint8",
-                           crs=utm.to_wkt(), transform=from_origin(ext[0], ext[3], px, py),
-                           compress="lzw", photometric="RGB", BIGTIFF="IF_SAFER") as dst:
-            dst.write(arr.transpose(2, 0, 1))
-    except Exception as e:
-        log(f"TIFF georeference embed skipped ({type(e).__name__}); the .tfw/.prj sidecar files still georeference it.")
     return path
 
 
