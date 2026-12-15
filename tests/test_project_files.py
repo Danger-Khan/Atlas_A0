@@ -4,9 +4,13 @@
 """Release files exist, carry the author line, and stay in step (version, licence, name-template safety)."""
 import os
 import re
-import tomllib
 
 import pytest
+
+try:
+    import tomllib  # Python 3.11+
+except ModuleNotFoundError:  # Python 3.10: same API from the tomli package (requirements-dev.txt)
+    tomllib = pytest.importorskip("tomli")
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 AUTHOR = "Imaad Ullah Khan Yameen"
