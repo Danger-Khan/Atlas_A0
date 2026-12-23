@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 400" width="1280" height="400" role="img" aria-label="AtlasA0 banner">
+<!-- Author: Imaad Ullah Khan Yameen | Email: yameenimaad@gmail.com | This code is not for sale. -->
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0B2730"/><stop offset="0.6" stop-color="#12434F"/><stop offset="1" stop-color="#1F7A8C"/>
+  </linearGradient>
+  <linearGradient id="title" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#BFE6EE"/>
+  </linearGradient>
+  <pattern id="grat" width="40" height="40" patternUnits="userSpaceOnUse">
+    <path d="M40 0H0V40" fill="none" stroke="#FFFFFF" stroke-opacity="0.06"/>
+  </pattern>
+  <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+    <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#000000" flood-opacity="0.45"/>
+  </filter>
+  <clipPath id="mapclip"><rect x="0" y="0" width="216" height="232"/></clipPath>
+</defs>
+<rect width="1280" height="400" fill="url(#bg)"/>
+<rect width="1280" height="400" fill="url(#grat)"/>
+<g transform="rotate(-7 1010 210)">
+<rect x="860" y="46" width="250" height="344" rx="4" fill="#D7ECF0" fill-opacity="0.9" filter="url(#shadow)"/>
+</g>
+<g filter="url(#shadow)">
+<rect x="900" y="28" width="250" height="344" rx="4" fill="#FBFAF6" fill-opacity="1.0" />
+</g>
+<text x="917" y="56" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1D2A30">PESHAWAR</text>
+<text x="917" y="71" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="9" fill="#5B6B70">Khyber Pakhtunkhwa · A0 · 300 dpi · UTM 42N</text>
+<g transform="translate(917 80)" clip-path="url(#mapclip)">
+<rect x="0" y="0" width="216" height="232" fill="#EFEADF"/>
+<rect x="8" y="10" width="60" height="44" rx="6" fill="#D9E8C8"/>
+<rect x="140" y="150" width="70" height="60" rx="6" fill="#D9E8C8"/>
+<rect x="96" y="20" width="48" height="30" rx="6" fill="#E9D9CF"/>
+<rect x="20" y="150" width="54" height="40" rx="6" fill="#E9D9CF"/>
+<rect x="150" y="40" width="52" height="46" rx="6" fill="#DCE6D2"/>
+<path d="M-10 70 C 40 60, 70 110, 110 104 S 180 70, 230 96" fill="none" stroke="#9CC9E0" stroke-width="9"/>
+<path d="M-10 70 C 40 60, 70 110, 110 104 S 180 70, 230 96" fill="none" stroke="#7FB6D3" stroke-width="2.5"/>
+<path d="M6 196 L 40 120 L 26 40 L 92 8 L 170 24 L 208 92 L 190 176 L 120 224 Z" fill="none" stroke="#8A6FA8" stroke-width="2" stroke-dasharray="6 3"/>
+<g stroke="#FFFFFF" stroke-width="3" stroke-linecap="round">
+<line x1="15" y1="0" x2="20" y2="232"/>
+<line x1="40" y1="0" x2="42" y2="232"/>
+<line x1="66" y1="0" x2="72" y2="232"/>
+<line x1="86" y1="0" x2="79" y2="232"/>
+<line x1="116" y1="0" x2="119" y2="232"/>
+<line x1="135" y1="0" x2="126" y2="232"/>
+<line x1="165" y1="0" x2="162" y2="232"/>
+<line x1="185" y1="0" x2="175" y2="232"/>
+<line x1="216" y1="0" x2="226" y2="232"/>
+<line x1="0" y1="10" x2="216" y2="19"/>
+<line x1="0" y1="42" x2="216" y2="46"/>
+<line x1="0" y1="64" x2="216" y2="73"/>
+<line x1="0" y1="88" x2="216" y2="94"/>
+<line x1="0" y1="115" x2="216" y2="106"/>
+<line x1="0" y1="140" x2="216" y2="136"/>
+<line x1="0" y1="169" x2="216" y2="178"/>
+<line x1="0" y1="192" x2="216" y2="196"/>
+<line x1="0" y1="223" x2="216" y2="227"/>
+</g>
+<g stroke="#C9C2B3" stroke-width="0.8">
+<line x1="12" y1="0" x2="12" y2="232"/>
+<line x1="37" y1="0" x2="37" y2="232"/>
+<line x1="62" y1="0" x2="62" y2="232"/>
+<line x1="87" y1="0" x2="87" y2="232"/>
+<line x1="112" y1="0" x2="112" y2="232"/>
+<line x1="137" y1="0" x2="137" y2="232"/>
+<line x1="162" y1="0" x2="162" y2="232"/>
+<line x1="187" y1="0" x2="187" y2="232"/>
+<line x1="212" y1="0" x2="212" y2="232"/>
+</g>
+<path d="M0 180 C 60 160, 120 150, 216 120" fill="none" stroke="#F2B45C" stroke-width="5"/>
+<path d="M70 0 C 80 80, 100 150, 92 232" fill="none" stroke="#F2B45C" stroke-width="5"/>
+<path d="M0 30 L 216 210" fill="none" stroke="#E5875A" stroke-width="3.5"/>
+<circle cx="46" cy="92" r="7" fill="#D64545" stroke="#FFFFFF" stroke-width="1.5"/>
+<path d="M42.5 92H49.5M46 88.5V95.5" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="132" cy="62" r="7" fill="#D64545" stroke="#FFFFFF" stroke-width="1.5"/>
+<path d="M128.5 62H135.5M132 58.5V65.5" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="160" cy="196" r="7" fill="#D64545" stroke="#FFFFFF" stroke-width="1.5"/>
+<path d="M156.5 196H163.5M160 192.5V199.5" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="104" cy="170" r="7" fill="#D64545" stroke="#FFFFFF" stroke-width="1.5"/>
+<path d="M100.5 170H107.5M104 166.5V173.5" stroke="#FFFFFF" stroke-width="2"/>
+<rect x="24.5" y="126.5" width="11" height="11" rx="2" fill="#2E6FB7" stroke="#FFFFFF" stroke-width="1.5"/>
+<rect x="114.5" y="34.5" width="11" height="11" rx="2" fill="#2E6FB7" stroke="#FFFFFF" stroke-width="1.5"/>
+<rect x="180.5" y="134.5" width="11" height="11" rx="2" fill="#2E6FB7" stroke="#FFFFFF" stroke-width="1.5"/>
+<rect x="56.5" y="204.5" width="11" height="11" rx="2" fill="#2E6FB7" stroke="#FFFFFF" stroke-width="1.5"/>
+<rect x="144.5" y="104.5" width="11" height="11" rx="2" fill="#2E6FB7" stroke="#FFFFFF" stroke-width="1.5"/>
+</g>
+<rect x="917" y="80" width="216" height="232" fill="none" stroke="#1D2A30" stroke-width="1.2"/>
+<g transform="translate(1115 98)"><circle r="11" fill="#FFFFFF" fill-opacity="0.9"/><path d="M0 -8 L5 6 L0 3 L-5 6 Z" fill="#1D2A30"/><text y="-12" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="8" font-weight="700" fill="#1D2A30">N</text></g>
+<g transform="translate(923 86)"><rect width="62" height="34" rx="3" fill="#FFFFFF" fill-opacity="0.92" stroke="#C9C2B3"/><circle cx="9" cy="10" r="4" fill="#D64545"/><text x="17" y="13" font-family="Segoe UI, Arial, sans-serif" font-size="7.5" fill="#1D2A30">Hospitals</text><rect x="5" y="20" width="8" height="8" rx="1.5" fill="#2E6FB7"/><text x="17" y="27" font-family="Segoe UI, Arial, sans-serif" font-size="7.5" fill="#1D2A30">Schools</text></g>
+<g transform="translate(917 330)"><rect x="0" y="0" width="30" height="5" fill="#1D2A30"/><rect x="30" y="0" width="30" height="5" fill="#FFFFFF" stroke="#1D2A30" stroke-width="0.8"/><rect x="60" y="0" width="30" height="5" fill="#1D2A30"/><text x="0" y="16" font-family="Segoe UI, Arial, sans-serif" font-size="7.5" fill="#5B6B70">0</text><text x="90" y="16" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="7.5" fill="#5B6B70">2 km · 1:17,000</text><text x="216" y="28" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="7" fill="#5B6B70">Map data © OpenStreetMap contributors</text></g>
+<g transform="translate(80 92)"><rect x="0" y="0" width="64" height="64" rx="14" fill="#FFFFFF" fill-opacity="0.12" stroke="#FFFFFF" stroke-opacity="0.35"/><path d="M32 12 C 22 12 15 19.5 15 29 C 15 41 32 54 32 54 C 32 54 49 41 49 29 C 49 19.5 42 12 32 12 Z" fill="#E05A5A"/><circle cx="32" cy="29" r="7" fill="#FFFFFF"/></g>
+<g font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+<text x="162" y="146" font-size="76" font-weight="800" fill="url(#title)" letter-spacing="-1">AtlasA0</text>
+<text x="82" y="200" font-size="25" fill="#DCEFF3">Print-ready and GIS-ready maps of Pakistan</text>
+<text x="82" y="230" font-size="18" fill="#A9CFD8">from OpenStreetMap: country, provinces, districts and cities</text>
+<rect x="82" y="262" width="156" height="32" rx="16" fill="#FFFFFF" fill-opacity="0.1" stroke="#FFFFFF" stroke-opacity="0.4"/>
+<text x="160" y="283" font-size="14.5" fill="#FFFFFF" text-anchor="middle">A0 to A4 posters</text>
+<rect x="248" y="262" width="173" height="32" rx="16" fill="#FFFFFF" fill-opacity="0.1" stroke="#FFFFFF" stroke-opacity="0.4"/>
+<text x="334" y="283" font-size="14.5" fill="#FFFFFF" text-anchor="middle">Georeferenced TIFF</text>
+<rect x="430" y="262" width="242" height="32" rx="16" fill="#FFFFFF" fill-opacity="0.1" stroke="#FFFFFF" stroke-opacity="0.4"/>
+<text x="551" y="283" font-size="14.5" fill="#FFFFFF" text-anchor="middle">Receptors to CSV and Excel</text>
+<text x="82" y="336" font-size="14" fill="#8FBFCA">v1.1.1 · command line, Python API and desktop app · Windows, macOS, Linux</text>
+</g>
+</svg>

@@ -2,5 +2,6 @@
 # Email: yameenimaad@gmail.com
 # This code is not for sale.
 pytest
+tomli; python_version < "3.11"   # tests read pyproject.toml; Python 3.11+ has tomllib built in
 openpyxl
 -r requirements.txt

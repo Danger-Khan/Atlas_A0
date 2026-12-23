@@ -1,0 +1,64 @@
+# Author: Imaad Ullah Khan Yameen
+# Email: yameenimaad@gmail.com
+# This code is not for sale.
+name: Bug report
+description: A map, file or the window does not come out as it should.
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What went wrong, and what did you expect instead?
+    validations:
+      required: true
+  - type: textarea
+    id: command
+    attributes:
+      label: Command, batch job or GUI settings
+      description: The exact command (or batch JSON), or the GUI tabs you used.
+      render: shell
+      placeholder: python -m atlasa0 --district Swat --in kpk --type landuse --format png tiff --dpi 200
+    validations:
+      required: true
+  - type: dropdown
+    id: level
+    attributes:
+      label: Map level
+      multiple: true
+      options:
+        - Country
+        - Province
+        - District
+        - City
+  - type: dropdown
+    id: output
+    attributes:
+      label: Output that is wrong
+      multiple: true
+      options:
+        - PNG poster
+        - GeoTIFF (.tif / .tfw / .prj)
+        - Receptor files (CSV / GeoJSON / Excel)
+        - GUI window
+        - Installer / Windows app
+  - type: input
+    id: version
+    attributes:
+      label: AtlasA0 version
+      description: "`python -m atlasa0 --about` shows it."
+      placeholder: "1.1.1"
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: System and Python version
+      placeholder: "Windows 11, Python 3.12"
+  - type: textarea
+    id: log
+    attributes:
+      label: Log and screenshots
+      description: Paste the run log (the lines starting with [region/type]) and drag in a screenshot or a small `--preview` map.
+      render: text
